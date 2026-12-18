@@ -24,7 +24,7 @@
 
 - **资源寻址与分区加载**　[Addressables-Sample](https://github.com/AboutUnity/Addressables-Sample) · [Unity-Streamed-Object](https://github.com/Game-Challenge/Unity-Streamed-Object)
 - **模型交换与建模**　[UnityGLTF](https://github.com/AboutUnity/UnityGLTF) · [glTFast](https://github.com/AboutUnity/glTFast) · [Blunder3D](https://github.com/AboutUnity/Blunder3D) · [Canvastique3D](https://github.com/AboutUnity/Canvastique3D)
-- **网格与程序化几何**　[MeshMaker](https://github.com/AboutUnity/MeshMaker) · [genesis](https://github.com/AboutUnity/genesis) · [Unity-Procedural-Rock-Generation](https://github.com/AboutUnity/Unity-Procedural-Rock-Generation)
+- **网格与程序化几何**　[MeshMaker](https://github.com/AboutUnity/MeshMaker) · [com.doji.genesis](https://github.com/AboutUnity/com.doji.genesis) · [Unity-Procedural-Rock-Generation](https://github.com/AboutUnity/Unity-Procedural-Rock-Generation)
 
 ## 玩法与平台
 
@@ -32,6 +32,19 @@
 - **路径、视野与地形**　[PathFindingVisualization](https://github.com/AboutUnity/PathFindingVisualization) · [Field-of-View](https://github.com/AboutUnity/Field-of-View) · [vts-browser-unity-plugin](https://github.com/AboutUnity/vts-browser-unity-plugin)
 - **物理与矩阵计算**　[unity_pbd_pendulum](https://github.com/AboutUnity/unity_pbd_pendulum) · [GPUMatrixMultiplicationTest](https://github.com/AboutUnity/GPUMatrixMultiplicationTest)
 - **iOS 原生接口与深层链接**　[iOSNativeCodeSamples](https://github.com/AboutUnity/iOSNativeCodeSamples) · [unity-deeplink](https://github.com/AboutUnity/unity-deeplink)
+
+## 同名项目怎么选
+
+- **绘画**　[涂鸦与画笔着色器](https://github.com/AboutUnity/UnityPaint) · [可选笔刷与颜色面板](https://github.com/AboutUnity/UnityPaint-BrushPalette)
+- **资源**　[姿势编辑与通用组件](https://github.com/AboutUnity/unityassets) · [网格切割与着色器](https://github.com/AboutUnity/UnityAssets-MeshCutAndShaders)
+- **工具**　[相机剔除与后处理](https://github.com/AboutUnity/UnityTools) · [中文标签与构建辅助](https://github.com/AboutUnity/UnityTools-Localization) · [C# 扩展方法](https://github.com/AboutUnity/Unity-Utils) · [Shinn 开发工具包](https://github.com/AboutUnity/ShinnUtils)
+- **组件示例**　[摇杆与界面显示](https://github.com/AboutUnity/Unity) · [资源热更新与网络通信](https://github.com/AboutUnity/Unity-AssetBundlesAndNetworking)
+- **口型动画**　[FMOD 与动画烘焙](https://github.com/AboutUnity/LipSync) · [Rhubarb 与 Timeline](https://github.com/AboutUnity/LipSync-RhubarbTimeline)
+- **红点**　[活动事件与红点框架](https://github.com/AboutUnity/RedDotSystem) · [前缀树与监听](https://github.com/AboutUnity/RedDotSystem-Trie) · [UI 专题的轻量树形节点](https://github.com/AboutUnityUI/RedDotSystem)
+- **取色**　[色板与高级面板](https://github.com/AboutUnity/UnityColorPicker) · [运行时着色器取色](https://github.com/AboutUnity/UnityColorPicker-ShaderUI)
+- **黏菌模拟**　[SebLague 的多通道实验](https://github.com/AboutUnity/Slime-Simulation) · [Sopiro 的计算着色器示例](https://github.com/AboutUnity/Slime-Simulation-Sopiro)
+- **IL2CPP 工具**　[Jumboperson 的 C++ 实现](https://github.com/AboutUnity/Il2CppDumper) · [Perfare 的 .NET 实现](https://github.com/AboutUnity/Il2CppDumper-DotNet)
+- **四叉树**　[genaray 的结构体支持版](https://github.com/AboutUnity/QuadTrees) · [splitice 的点与矩形实现](https://github.com/AbooutCSharp/QuadTrees)
 
 ---
 
