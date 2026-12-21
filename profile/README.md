@@ -1,4 +1,4 @@
-# Unity 开发总目录
+# Unity 总目录与通用组件
 
 按任务进入专题。若需要组合多种能力，先从框架或完整项目入手，再查具体组件。
 
@@ -13,35 +13,35 @@
 
 ## 引擎与运行时
 
-- **源码与通用工具**　[UnityCsReference](https://github.com/AboutUnity/UnityCsReference) · [Unity-Development-Toolkit](https://github.com/Game-Challenge/Unity-Development-Toolkit) · [ShinnUtils](https://github.com/AboutUnity/ShinnUtils)
-- **异步与响应式**　[UniTask](https://github.com/AboutUnity/UniTask) · [AwaitExtensions](https://github.com/AboutUnity/AwaitExtensions) · [UniRx](https://github.com/AboutUnity/UniRx)
-- **数据与存档**　[Newtonsoft.Json](https://github.com/AboutUnity/Newtonsoft.Json) · [SaveGameFree](https://github.com/AboutUnity/SaveGameFree)
-- **对象池与回放**　[QuickPool](https://github.com/AboutUnity/QuickPool) · [TinyReplaySystem](https://github.com/AboutUnity/TinyReplaySystem) · [InGameReplay](https://github.com/AboutUnity/InGameReplay)
-- **输入、动画与音频**　[com.unity.inputsystem](https://github.com/AboutUnity/com.unity.inputsystem) · [PrimeTween](https://github.com/AboutUnity/PrimeTween) · [AudioVisualization](https://github.com/AboutUnity/AudioVisualization)
+- **源码与通用工具**　[UnityCsReference](https://github.com/AboutUnity/UnityCsReference) · [Game-Challenge/Unity-Development-Toolkit](https://github.com/Game-Challenge/Unity-Development-Toolkit) · [ShinnUtils](https://github.com/AboutUnity/ShinnUtils)
+- **异步与响应式**　[AboutUnityConcurrency/UniTask](https://github.com/AboutUnityConcurrency/UniTask) · [AboutUnityConcurrency/AwaitExtensions](https://github.com/AboutUnityConcurrency/AwaitExtensions) · [AboutUnityConcurrency/UniRx](https://github.com/AboutUnityConcurrency/UniRx)
+- **数据与存档**　[AboutUnityData/Newtonsoft.Json](https://github.com/AboutUnityData/Newtonsoft.Json) · [SaveGameFree](https://github.com/AboutUnity/SaveGameFree)
+- **对象池与回放**　[AboutUnityOptimizing/QuickPool](https://github.com/AboutUnityOptimizing/QuickPool) · [AboutUnityAnimation/TinyReplaySystem](https://github.com/AboutUnityAnimation/TinyReplaySystem) · [AboutUnityAnimation/InGameReplay](https://github.com/AboutUnityAnimation/InGameReplay)
+- **输入、动画与音频**　[AboutUnityInput/com.unity.inputsystem](https://github.com/AboutUnityInput/com.unity.inputsystem) · [AboutUnityAnimation/PrimeTween](https://github.com/AboutUnityAnimation/PrimeTween) · [AboutUnityAudio/AudioVisualization](https://github.com/AboutUnityAudio/AudioVisualization)
 - **脚本、模组与构建**　[Tutorial002-LuaDialogue](https://github.com/AboutUnity/Tutorial002-LuaDialogue) · [UniverseLib](https://github.com/AboutUnity/UniverseLib) · [ght](https://github.com/AboutUnity/ght)
 
 ## 资源与场景
 
-- **资源寻址与分区加载**　[Addressables-Sample](https://github.com/AboutUnity/Addressables-Sample) · [Unity-Streamed-Object](https://github.com/Game-Challenge/Unity-Streamed-Object)
-- **模型交换与建模**　[UnityGLTF](https://github.com/AboutUnity/UnityGLTF) · [glTFast](https://github.com/AboutUnity/glTFast) · [Blunder3D](https://github.com/AboutUnity/Blunder3D) · [Canvastique3D](https://github.com/AboutUnity/Canvastique3D)
-- **网格与程序化几何**　[MeshMaker](https://github.com/AboutUnity/MeshMaker) · [com.doji.genesis](https://github.com/AboutUnity/com.doji.genesis) · [Unity-Procedural-Rock-Generation](https://github.com/AboutUnity/Unity-Procedural-Rock-Generation)
+- **资源寻址与分区加载**　[AboutUnityAssetManagement/Addressables-Sample](https://github.com/AboutUnityAssetManagement/Addressables-Sample) · [AboutUnityAssetManagement/Unity-Streamed-Object](https://github.com/AboutUnityAssetManagement/Unity-Streamed-Object)
+- **模型交换与建模**　[AboutUnityAssetManagement/UnityGLTF](https://github.com/AboutUnityAssetManagement/UnityGLTF) · [AboutUnityAssetManagement/glTFast](https://github.com/AboutUnityAssetManagement/glTFast) · [Blunder3D](https://github.com/AboutUnity/Blunder3D) · [Canvastique3D](https://github.com/AboutUnity/Canvastique3D)
+- **网格与程序化几何**　[AboutUnityGeometry/MeshMaker](https://github.com/AboutUnityGeometry/MeshMaker) · [AboutUnityGeometry/com.doji.genesis](https://github.com/AboutUnityGeometry/com.doji.genesis) · [AboutUnityGeometry/Unity-Procedural-Rock-Generation](https://github.com/AboutUnityGeometry/Unity-Procedural-Rock-Generation)
 
 ## 玩法与平台
 
-- **时间轴与战斗演示**　[TimeLine](https://github.com/AboutUnity/TimeLine) · [TimeLineBattle](https://github.com/AboutUnity/TimeLineBattle)
-- **路径、视野与地形**　[PathFindingVisualization](https://github.com/AboutUnity/PathFindingVisualization) · [Field-of-View](https://github.com/AboutUnity/Field-of-View) · [vts-browser-unity-plugin](https://github.com/AboutUnity/vts-browser-unity-plugin)
-- **物理与矩阵计算**　[unity_pbd_pendulum](https://github.com/AboutUnity/unity_pbd_pendulum) · [GPUMatrixMultiplicationTest](https://github.com/AboutUnity/GPUMatrixMultiplicationTest)
-- **iOS 原生接口与深层链接**　[iOSNativeCodeSamples](https://github.com/AboutUnity/iOSNativeCodeSamples) · [unity-deeplink](https://github.com/AboutUnity/unity-deeplink)
+- **时间轴与战斗演示**　[AboutUnityAnimation/TimeLine](https://github.com/AboutUnityAnimation/TimeLine) · [TimeLineBattle](https://github.com/AboutUnity/TimeLineBattle)
+- **路径、视野与地形**　[AboutUnityNavigation/PathFindingVisualization](https://github.com/AboutUnityNavigation/PathFindingVisualization) · [Field-of-View](https://github.com/AboutUnity/Field-of-View) · [vts-browser-unity-plugin](https://github.com/AboutUnity/vts-browser-unity-plugin)
+- **物理与矩阵计算**　[AboutUnityPhysics/unity_pbd_pendulum](https://github.com/AboutUnityPhysics/unity_pbd_pendulum) · [GPUMatrixMultiplicationTest](https://github.com/AboutUnity/GPUMatrixMultiplicationTest)
+- **iOS 原生接口与深层链接**　[AboutUnityNative/iOSNativeCodeSamples](https://github.com/AboutUnityNative/iOSNativeCodeSamples) · [AboutUnityNative/unity-deeplink](https://github.com/AboutUnityNative/unity-deeplink)
 
 ## 同名项目怎么选
 
 - **绘画**　[涂鸦与画笔着色器](https://github.com/AboutUnity/UnityPaint) · [可选笔刷与颜色面板](https://github.com/AboutUnity/UnityPaint-BrushPalette)
-- **资源**　[姿势编辑与通用组件](https://github.com/AboutUnity/unityassets) · [网格切割与着色器](https://github.com/AboutUnity/UnityAssets-MeshCutAndShaders)
-- **工具**　[相机剔除与后处理](https://github.com/AboutUnity/UnityTools) · [中文标签与构建辅助](https://github.com/AboutUnity/UnityTools-Localization) · [C# 扩展方法](https://github.com/AboutUnity/Unity-Utils) · [Shinn 开发工具包](https://github.com/AboutUnity/ShinnUtils)
-- **组件示例**　[摇杆与界面显示](https://github.com/AboutUnity/Unity) · [资源热更新与网络通信](https://github.com/AboutUnity/Unity-AssetBundlesAndNetworking)
-- **口型动画**　[FMOD 与动画烘焙](https://github.com/AboutUnity/LipSync) · [Rhubarb 与 Timeline](https://github.com/AboutUnity/LipSync-RhubarbTimeline)
-- **红点**　[活动事件与红点框架](https://github.com/AboutUnity/RedDotSystem) · [前缀树与监听](https://github.com/AboutUnity/RedDotSystem-Trie) · [UI 专题的轻量树形节点](https://github.com/AboutUnityUI/RedDotSystem)
-- **取色**　[色板与高级面板](https://github.com/AboutUnity/UnityColorPicker) · [运行时着色器取色](https://github.com/AboutUnity/UnityColorPicker-ShaderUI)
+- **资源**　[姿势编辑与通用组件](https://github.com/AboutUnity/unityassets) · [网格切割与着色器](https://github.com/AboutUnityGeometry/UnityAssets-MeshCutAndShaders)
+- **工具**　[相机剔除与后处理](https://github.com/AboutUnity/UnityTools) · [中文标签与构建辅助](https://github.com/AboutUnityData/UnityTools-Localization) · [C# 扩展方法](https://github.com/AboutUnity/Unity-Utils) · [Shinn 开发工具包](https://github.com/AboutUnity/ShinnUtils)
+- **组件示例**　[摇杆与界面显示](https://github.com/AboutUnity/Unity) · [资源热更新与网络通信](https://github.com/AboutUnityAssetManagement/Unity-AssetBundlesAndNetworking)
+- **口型动画**　[FMOD 与动画烘焙](https://github.com/AboutUnityAnimation/LipSync) · [Rhubarb 与 Timeline](https://github.com/AboutUnityAnimation/LipSync-RhubarbTimeline)
+- **红点**　[活动事件与红点框架](https://github.com/AboutUnity/RedDotSystem) · [前缀树与监听](https://github.com/AboutUnityUI/RedDotSystem-Trie) · [UI 专题的轻量树形节点](https://github.com/AboutUnityUI/RedDotSystem)
+- **取色**　[色板与高级面板](https://github.com/AboutUnityUI/UnityColorPicker) · [运行时着色器取色](https://github.com/AboutUnityUI/UnityColorPicker-ShaderUI)
 - **黏菌模拟**　[SebLague 的多通道实验](https://github.com/AboutUnity/Slime-Simulation) · [Sopiro 的计算着色器示例](https://github.com/AboutUnity/Slime-Simulation-Sopiro)
 - **IL2CPP 工具**　[Jumboperson 的 C++ 实现](https://github.com/AboutUnity/Il2CppDumper) · [Perfare 的 .NET 实现](https://github.com/AboutUnity/Il2CppDumper-DotNet)
 - **四叉树**　[genaray 的结构体支持版](https://github.com/AboutUnity/QuadTrees) · [splitice 的点与矩形实现](https://github.com/AbooutCSharp/QuadTrees)
@@ -49,3 +49,31 @@
 ---
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnity/repositories)
+
+## SDK 与第三方接入
+
+[airconsole-unity-plugin](https://github.com/AboutUnity/airconsole-unity-plugin) · [googleads-mobile-unity](https://github.com/AboutUnity/googleads-mobile-unity) · [IFlySDKForUnity](https://github.com/AboutUnity/IFlySDKForUnity) · [mopub-unity-sdk](https://github.com/AboutUnity/mopub-unity-sdk) · [play-games-plugin-for-unity](https://github.com/AboutUnity/play-games-plugin-for-unity) · [simple-firebase-unity](https://github.com/AboutUnity/simple-firebase-unity) · [AboutUnityNative/unity-webview](https://github.com/AboutUnityNative/unity-webview) · [AboutUnityNative/UnityWebBrowser](https://github.com/AboutUnityNative/UnityWebBrowser)
+
+## Unity 开发资源
+
+[AboutDeveloperResources/awesome-3D-gaussian-splatting](https://github.com/AboutDeveloperResources/awesome-3D-gaussian-splatting) · [AboutDeveloperResources/awesome-gamelift](https://github.com/AboutDeveloperResources/awesome-gamelift) · [AboutDeveloperResources/awesome-opensource-unity](https://github.com/AboutDeveloperResources/awesome-opensource-unity) · [AboutDeveloperResources/awesome-unity](https://github.com/AboutDeveloperResources/awesome-unity) · [AboutDeveloperResources/awesome-unity-open-source-on-github](https://github.com/AboutDeveloperResources/awesome-unity-open-source-on-github) · [AboutDeveloperResources/awesome-unity3d](https://github.com/AboutDeveloperResources/awesome-unity3d) · [AboutDeveloperResources/BestUnityTools](https://github.com/AboutDeveloperResources/BestUnityTools)
+
+## Unity 事件与状态
+
+[Enhanced-Unity-ScriptableObject-Game-Event-System](https://github.com/AboutUnity/Enhanced-Unity-ScriptableObject-Game-Event-System) · [EventBetter](https://github.com/AboutUnity/EventBetter) · [EventMgr](https://github.com/AboutUnity/EventMgr) · [GameEvent](https://github.com/AboutUnity/GameEvent) · [MessageCenter](https://github.com/AboutUnity/MessageCenter) · [SerializableCallback](https://github.com/AboutUnity/SerializableCallback) · [SerializableEvent](https://github.com/AboutUnity/SerializableEvent) · [signal-system](https://github.com/AboutUnity/signal-system) · [UniFlux](https://github.com/AboutUnity/UniFlux) · [AboutUnityFramework/unity-atoms](https://github.com/AboutUnityFramework/unity-atoms) · [unity-events](https://github.com/AboutUnity/unity-events) · [UnityEventAggregator](https://github.com/AboutUnity/UnityEventAggregator)
+
+## 相关项目
+
+[CollectAIRelated/LLMUnity](https://github.com/CollectAIRelated/LLMUnity) · [CollectAIRelated/RAGSearchUnity](https://github.com/CollectAIRelated/RAGSearchUnity) · [AboutAIAgents/Unity-Intelligence-MCP](https://github.com/AboutAIAgents/Unity-Intelligence-MCP)
+
+## 按任务浏览专题
+
+- **搭建项目**　[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [Unity 框架与配套项目](https://github.com/AboutUnityFramework) · [Unity 游戏与完整项目](https://github.com/AboutUnityGame) · [Unity 教程与综合示例](https://github.com/AboutUnitySamples) · [Unity 独立版本对照](https://github.com/AboutUnityVariants) · [Unity 游戏实现研究](https://github.com/UnityDecompileGame)
+
+- **画面与媒体**　[图形学与渲染器](https://github.com/AboutComputerGraphics) · [Unity 音频与语音](https://github.com/AboutUnityAudio) · [Unity 相机与镜头](https://github.com/AboutUnityCamera) · [Unity 粒子与模拟](https://github.com/AboutUnityParticles) · [Unity 渲染技术](https://github.com/AboutUnityRendering) · [Unity 着色器与材质](https://github.com/AboutUnityShader) · [Unity 精灵与图集](https://github.com/AboutUnitySprites) · [Unity 视觉特效](https://github.com/AboutUnityVFXs) · [Unity 视频与采集](https://github.com/AboutUnityVideo)
+
+- **场景与运动**　[Unity 动画与时间线](https://github.com/AboutUnityAnimation) · [Unity 角色与姿态](https://github.com/AboutUnityAvatars) · [Unity 几何与场景生成](https://github.com/AboutUnityGeometry) · [Unity 数学与空间索引](https://github.com/AboutUnityMath) · [Unity 寻路与避障](https://github.com/AboutUnityNavigation) · [Unity 物理与角色控制](https://github.com/AboutUnityPhysics) · [Unity 车辆物理](https://github.com/CarByUnity)
+
+- **交互与平台**　[增强现实与空间交互](https://github.com/AboutAR) · [Unity Android 集成](https://github.com/AboutUnityAndroid) · [Unity 输入与手势](https://github.com/AboutUnityInput) · [Unity 原生平台接口](https://github.com/AboutUnityNative) · [Unity 界面与交互](https://github.com/AboutUnityUI) · [Unity WebGL 与浏览器集成](https://github.com/AboutUnityWebGL) · [虚拟现实与 WebXR](https://github.com/AboutVR)
+
+- **工程与性能**　[Unity 游戏 AI](https://github.com/AboutUnityAI) · [Unity 资源管理](https://github.com/AboutUnityAssetManagement) · [Unity 构建与发布工具](https://github.com/AboutUnityBuildTools) · [Unity 异步与并行](https://github.com/AboutUnityConcurrency) · [Unity 数据与本地化](https://github.com/AboutUnityData) · [Unity 日志与诊断](https://github.com/AboutUnityDiagnostics) · [Unity 编辑器与生产工具](https://github.com/AboutUnityEditor) · [Unity 网络通信](https://github.com/AboutUnityNetworking) · [Unity 性能分析与优化](https://github.com/AboutUnityOptimizing)
