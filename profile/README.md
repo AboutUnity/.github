@@ -22,6 +22,8 @@
 
 ## 资源与场景
 
+[ArtHausLeaderboard（Unity 排行榜与着色器）](https://github.com/AboutUnity/ArtHausLeaderboard)
+
 - **资源寻址与分区加载**　[AboutUnityAssetManagement/Addressables-Sample](https://github.com/AboutUnityAssetManagement/Addressables-Sample) · [AboutUnityAssetManagement/Unity-Streamed-Object](https://github.com/AboutUnityAssetManagement/Unity-Streamed-Object)
 - **模型交换与建模**　[AboutUnityAssetManagement/UnityGLTF](https://github.com/AboutUnityAssetManagement/UnityGLTF) · [AboutUnityAssetManagement/glTFast](https://github.com/AboutUnityAssetManagement/glTFast) · [Blunder3D](https://github.com/AboutUnity/Blunder3D) · [Canvastique3D](https://github.com/AboutUnity/Canvastique3D)
 - **网格与程序化几何**　[AboutUnityGeometry/MeshMaker](https://github.com/AboutUnityGeometry/MeshMaker) · [AboutUnityGeometry/com.doji.genesis](https://github.com/AboutUnityGeometry/com.doji.genesis) · [AboutUnityGeometry/Unity-Procedural-Rock-Generation](https://github.com/AboutUnityGeometry/Unity-Procedural-Rock-Generation)
