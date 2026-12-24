@@ -64,6 +64,10 @@
 
 [Enhanced-Unity-ScriptableObject-Game-Event-System](https://github.com/AboutUnity/Enhanced-Unity-ScriptableObject-Game-Event-System) · [EventBetter](https://github.com/AboutUnity/EventBetter) · [EventMgr](https://github.com/AboutUnity/EventMgr) · [GameEvent](https://github.com/AboutUnity/GameEvent) · [MessageCenter](https://github.com/AboutUnity/MessageCenter) · [SerializableCallback](https://github.com/AboutUnity/SerializableCallback) · [SerializableEvent](https://github.com/AboutUnity/SerializableEvent) · [signal-system](https://github.com/AboutUnity/signal-system) · [UniFlux](https://github.com/AboutUnity/UniFlux) · [AboutUnityFramework/unity-atoms](https://github.com/AboutUnityFramework/unity-atoms) · [unity-events](https://github.com/AboutUnity/unity-events) · [UnityEventAggregator](https://github.com/AboutUnity/UnityEventAggregator)
 
+## 虚拟世界与场景工具
+
+[unity-renderer](https://github.com/AboutUnityGame/unity-renderer) · [Path-Creator](https://github.com/AboutUnityGeometry/Path-Creator) · [ShapeEditor](https://github.com/AboutUnityGeometry/ShapeEditor) · [hedera](https://github.com/AboutUnityGeometry/hedera)
+
 ## 相关项目
 
 [CollectAIRelated/LLMUnity](https://github.com/CollectAIRelated/LLMUnity) · [CollectAIRelated/RAGSearchUnity](https://github.com/CollectAIRelated/RAGSearchUnity) · [AboutAIAgents/Unity-Intelligence-MCP](https://github.com/AboutAIAgents/Unity-Intelligence-MCP)
