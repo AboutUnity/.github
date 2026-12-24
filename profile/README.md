@@ -70,6 +70,8 @@
 
 ## 相关项目
 
+- [UnityToolbag](https://github.com/AboutUnity/UnityToolbag) 收录 Unity 开发工具，条件显示属性见 [Unity 2019.4 适配分支](https://github.com/AboutUnity/UnityToolbag/tree/variants/unity-2019)。
+
 - [tolua](https://github.com/AboutLua/tolua) 提供 Lua 与 Unity 的绑定，另有 [NewbieGameCoder 分支](https://github.com/AboutLua/tolua/tree/variants/newbiegamecoder)。
 
 - [gemserk-unity-prototypes](https://github.com/AboutUnityGame/gemserk-unity-prototypes) 收录独立的 Unity 游戏原型。
