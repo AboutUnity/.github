@@ -6,7 +6,7 @@
 
 - **搭项目**　[框架与配套项目](https://github.com/AboutUnityFramework) · [游戏与完整项目](https://github.com/AboutUnityGame)
 - **做工具和界面**　[编辑器与生产工具](https://github.com/AboutUnityEditor) · [界面与交互](https://github.com/AboutUnityUI)
-- **画面与演出**　[渲染技术](https://github.com/AboutUnityRendering) · [着色器与材质](https://github.com/AboutUnityShader) · [视觉特效](https://github.com/AboutUnityVFXs) · [粒子与模拟](https://github.com/AboutUnityParticles)
+- **画面与演出**　[渲染技术](https://github.com/AboutUnityRendering) · [着色器与材质](https://github.com/AboutUnityShader) · [视觉特效](https://github.com/AboutUnityVFX) · [粒子与模拟](https://github.com/AboutUnityParticles)
 - **优化与发布**　[性能分析与优化](https://github.com/AboutUnityOptimizing) · [Android 集成](https://github.com/AboutUnityAndroid) · [WebGL 与浏览器集成](https://github.com/AboutUnityWebGL)
 
 下面列出通用组件和示例。每个专题页底部都可进入对应组织的完整仓库列表。
@@ -72,7 +72,7 @@
 
 - **搭建项目**　[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [Unity 框架与配套项目](https://github.com/AboutUnityFramework) · [Unity 游戏与完整项目](https://github.com/AboutUnityGame) · [Unity 教程与综合示例](https://github.com/AboutUnitySamples) · [Unity 独立版本对照](https://github.com/AboutUnityVariants) · [Unity 游戏实现研究](https://github.com/AboutUnityGameResearch)
 
-- **画面与媒体**　[图形学与渲染器](https://github.com/AboutComputerGraphics) · [Unity 音频与语音](https://github.com/AboutUnityAudio) · [Unity 相机与镜头](https://github.com/AboutUnityCamera) · [Unity 粒子与模拟](https://github.com/AboutUnityParticles) · [Unity 渲染技术](https://github.com/AboutUnityRendering) · [Unity 着色器与材质](https://github.com/AboutUnityShader) · [Unity 精灵与图集](https://github.com/AboutUnitySprites) · [Unity 视觉特效](https://github.com/AboutUnityVFXs) · [Unity 视频与采集](https://github.com/AboutUnityVideo)
+- **画面与媒体**　[图形学与渲染器](https://github.com/AboutComputerGraphics) · [Unity 音频与语音](https://github.com/AboutUnityAudio) · [Unity 相机与镜头](https://github.com/AboutUnityCamera) · [Unity 粒子与模拟](https://github.com/AboutUnityParticles) · [Unity 渲染技术](https://github.com/AboutUnityRendering) · [Unity 着色器与材质](https://github.com/AboutUnityShader) · [Unity 精灵与图集](https://github.com/AboutUnitySprites) · [Unity 视觉特效](https://github.com/AboutUnityVFX) · [Unity 视频与采集](https://github.com/AboutUnityVideo)
 
 - **场景与运动**　[Unity 动画与时间线](https://github.com/AboutUnityAnimation) · [Unity 角色与姿态](https://github.com/AboutUnityAvatars) · [Unity 几何与场景生成](https://github.com/AboutUnityGeometry) · [Unity 数学与空间索引](https://github.com/AboutUnityMath) · [Unity 寻路与避障](https://github.com/AboutUnityNavigation) · [Unity 物理与角色控制](https://github.com/AboutUnityPhysics) · [Unity 车辆物理](https://github.com/AboutUnityVehicles)
 
