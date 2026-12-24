@@ -70,6 +70,9 @@
 
 ## 相关项目
 
+- [Warcraft.NET](https://github.com/AbooutCSharp/Warcraft.NET) 用于读写魔兽世界游戏资源格式。
+
+
 - [stateless](https://github.com/AbooutCSharp/stateless) 适用于 .NET 的状态机库，默认分支为 main。
 
 - [pkg-doctor](https://github.com/AboutUnityOptimizing/pkg-doctor) 用于 Unity 包体分析。
