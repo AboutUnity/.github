@@ -30,7 +30,7 @@
 
 ## 玩法与平台
 
-- **时间轴与战斗演示**　[AboutUnityAnimation/TimeLine](https://github.com/AboutUnityAnimation/TimeLine) · [TimeLineBattle](https://github.com/AboutUnity/TimeLineBattle)
+- **时间轴与战斗演示**　[AboutUnityAnimation/TimeLine](https://github.com/AboutUnityAnimation/TimeLine) · [TimeLineBattle](https://github.com/AboutUnityAnimation/TimeLineBattle)
 - **路径、视野与地形**　[AboutUnityNavigation/PathFindingVisualization](https://github.com/AboutUnityNavigation/PathFindingVisualization) · [Field-of-View](https://github.com/AboutUnity/Field-of-View) · [vts-browser-unity-plugin](https://github.com/AboutUnity/vts-browser-unity-plugin)
 - **物理与矩阵计算**　[AboutUnityPhysics/unity_pbd_pendulum](https://github.com/AboutUnityPhysics/unity_pbd_pendulum) · [GPUMatrixMultiplicationTest](https://github.com/AboutUnity/GPUMatrixMultiplicationTest)
 - **iOS 原生接口与深层链接**　[AboutUnityNative/iOSNativeCodeSamples](https://github.com/AboutUnityNative/iOSNativeCodeSamples) · [AboutUnityNative/unity-deeplink](https://github.com/AboutUnityNative/unity-deeplink)
@@ -106,3 +106,7 @@
 ## 网络通信专题
 
 [通用网络协议与通信框架](https://github.com/AboutNetworking) · [netty](https://github.com/AboutNetworking/netty)
+
+## 动画开发
+
+[动画、补间与时间线](https://github.com/AboutUnityAnimation) · [GPU 蒙皮、VAT 与群体动画](https://github.com/AboutUnityGPUAnimation)
