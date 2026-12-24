@@ -70,6 +70,8 @@
 
 ## 相关项目
 
+- [Cpp2IL](https://github.com/AboutUnity/Cpp2IL) 提供 IL2CPP 元数据分析和程序集导出。
+
 [CollectAIRelated/LLMUnity](https://github.com/CollectAIRelated/LLMUnity) · [CollectAIRelated/RAGSearchUnity](https://github.com/CollectAIRelated/RAGSearchUnity) · [AboutAIAgents/Unity-Intelligence-MCP](https://github.com/AboutAIAgents/Unity-Intelligence-MCP)
 
 ## 按任务浏览专题
