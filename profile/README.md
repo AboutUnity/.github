@@ -70,6 +70,8 @@
 
 ## 相关项目
 
+- [pkg-doctor](https://github.com/AboutUnityOptimizing/pkg-doctor) 用于 Unity 包体分析。
+
 - [Cpp2IL](https://github.com/AboutUnity/Cpp2IL) 提供 IL2CPP 元数据分析和程序集导出。
 
 [CollectAIRelated/LLMUnity](https://github.com/CollectAIRelated/LLMUnity) · [CollectAIRelated/RAGSearchUnity](https://github.com/CollectAIRelated/RAGSearchUnity) · [AboutAIAgents/Unity-Intelligence-MCP](https://github.com/AboutAIAgents/Unity-Intelligence-MCP)
