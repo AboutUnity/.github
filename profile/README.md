@@ -70,6 +70,8 @@
 
 ## 相关项目
 
+- [stateless](https://github.com/AbooutCSharp/stateless) 适用于 .NET 的状态机库，默认分支为 main。
+
 - [pkg-doctor](https://github.com/AboutUnityOptimizing/pkg-doctor) 用于 Unity 包体分析。
 
 - [Cpp2IL](https://github.com/AboutUnity/Cpp2IL) 提供 IL2CPP 元数据分析和程序集导出。
