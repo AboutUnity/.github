@@ -52,6 +52,31 @@
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnity/repositories)
 
+## 版本与示例
+
+| 需要查看的功能 | 项目与版本 |
+| --- | --- |
+| 从同步模型自动生成 LOD 组 | [MeshSync](https://github.com/AboutUnityGeometry/MeshSync) · [LOD 功能分支](https://github.com/AboutUnityGeometry/MeshSync/tree/variants/legacy-lod-visibility) |
+| 通过 Unity 包管理器接入自动化测试 | [unium](https://github.com/AboutUnityDiagnostics/unium) · [UPM 分支](https://github.com/AboutUnityDiagnostics/unium/tree/upm) |
+| 查看 Perfare 的 .NET 实现及历史版本 | [Il2CppDumper-DotNet](https://github.com/AboutUnity/Il2CppDumper-DotNet) · [版本标签](https://github.com/AboutUnity/Il2CppDumper-DotNet/tags) |
+| 读取 Unity 2022.3 资源和 Lua 字节码 | [AssetStudio](https://github.com/AboutUnityAssetManagement/AssetStudio) · [zhangjiequan 扩展分支](https://github.com/AboutUnityAssetManagement/AssetStudio/tree/variants/zhangjiequan) |
+| 在 Unity 2019.4 中按条件显示属性 | [UnityToolbag](https://github.com/AboutUnity/UnityToolbag) · [Unity 2019.4 适配分支](https://github.com/AboutUnity/UnityToolbag/tree/variants/unity-2019) |
+| 查看旧版 UI 演示场景 | [com.unity.uiextensions](https://github.com/AboutUnityUI/com.unity.uiextensions) · [Examples 分支](https://github.com/AboutUnityUI/com.unity.uiextensions/tree/Examples) |
+| 复现旧版相机调试演示 | [OpenKCC](https://github.com/AboutUnityPhysics/OpenKCC) · [Camera Demo #38](https://github.com/AboutUnityPhysics/OpenKCC/tree/18b3d7a079f957e270a9e3c52fdfc50a6e77aada) |
+| 比较 UnityMMO 的主线与开发版 | [UnityMMO](https://github.com/AboutUnityFramework/UnityMMO) · [master](https://github.com/AboutUnityFramework/UnityMMO/tree/master) · [dev](https://github.com/AboutUnityFramework/UnityMMO/tree/dev) |
+
+<details>
+<summary>按用途查找其他项目的主库和历史版本</summary>
+
+- **框架与渲染**　[Futile](https://github.com/AboutUnityFramework/Futile) · [CosmosEngine](https://github.com/AboutUnityFramework/CosmosEngine) · [unity-renderer](https://github.com/AboutUnityGame/unity-renderer)
+- **资源与数据**　[ABSystem](https://github.com/AboutUnityAssetManagement/ABSystem) · [AssetRipper](https://github.com/AboutUnityAssetManagement/AssetRipper) · [Nino](https://github.com/AboutUnityData/Nino) · [SuperTiled2Unity](https://github.com/AboutUnityEditor/SuperTiled2Unity) · [Unity-QuickSheet](https://github.com/AboutUnityEditor/Unity-QuickSheet)
+- **界面与字体**　[HSV-Color-Picker-Unity](https://github.com/AboutUnityUI/HSV-Color-Picker-Unity) · [ScreenManager](https://github.com/AboutUnityUI/ScreenManager) · [UnityScreenNavigator](https://github.com/AboutUnityUI/UnityScreenNavigator) · [TextInlineSprite](https://github.com/AboutUnityUI/TextInlineSprite) · [UnityTMProFontCustomizedCreater](https://github.com/AboutUnityUI/UnityTMProFontCustomizedCreater)
+- **角色与寻路**　[SuperCharacterController](https://github.com/AboutUnityPhysics/SuperCharacterController) · [dotsnav](https://github.com/AboutUnityNavigation/dotsnav) · [AStarPathfindingUnity](https://github.com/AboutUnityNavigation/AStarPathfindingUnity)
+- **编辑器与运行时工具**　[unity-mulligan-renamer](https://github.com/AboutUnityEditor/unity-mulligan-renamer) · [unity-toolbar-extender](https://github.com/AboutUnityEditor/unity-toolbar-extender) · [Unity3DRuntimeTransformGizmo](https://github.com/AboutUnityEditor/Unity3DRuntimeTransformGizmo)
+- **诊断与分析**　[bugsnag-unity](https://github.com/AboutUnityDiagnostics/bugsnag-unity) · [Cpp2IL](https://github.com/AboutUnity/Cpp2IL) · [UnityHeapExplorer](https://github.com/AboutUnityOptimizing/UnityHeapExplorer) · [UniteAustinTechnicalPresentation](https://github.com/AboutUnity/UniteAustinTechnicalPresentation)
+
+</details>
+
 ## SDK 与第三方接入
 
 [airconsole-unity-plugin](https://github.com/AboutUnity/airconsole-unity-plugin) · [googleads-mobile-unity](https://github.com/AboutUnity/googleads-mobile-unity) · [IFlySDKForUnity](https://github.com/AboutUnity/IFlySDKForUnity) · [mopub-unity-sdk](https://github.com/AboutUnity/mopub-unity-sdk) · [play-games-plugin-for-unity](https://github.com/AboutUnity/play-games-plugin-for-unity) · [simple-firebase-unity](https://github.com/AboutUnity/simple-firebase-unity) · [AboutUnityNative/unity-webview](https://github.com/AboutUnityNative/unity-webview) · [AboutUnityNative/UnityWebBrowser](https://github.com/AboutUnityNative/UnityWebBrowser)
@@ -95,7 +120,7 @@
 
 ## 按任务浏览专题
 
-- **搭建项目**　[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [Unity 框架与配套项目](https://github.com/AboutUnityFramework) · [Unity 游戏与完整项目](https://github.com/AboutUnityGame) · [Unity 教程与综合示例](https://github.com/AboutUnitySamples) · [Unity 独立版本对照](https://github.com/AboutUnityVariants) · [Unity 游戏实现研究](https://github.com/AboutUnityGameResearch)
+- **搭建项目**　[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [Unity 框架与配套项目](https://github.com/AboutUnityFramework) · [Unity 游戏与完整项目](https://github.com/AboutUnityGame) · [Unity 教程与综合示例](https://github.com/AboutUnitySamples) · [版本与示例](#版本与示例) · [Unity 游戏实现研究](https://github.com/AboutUnityGameResearch)
 
 - **画面与媒体**　[图形学与渲染器](https://github.com/AboutComputerGraphics) · [Unity 音频与语音](https://github.com/AboutUnityAudio) · [Unity 相机与镜头](https://github.com/AboutUnityCamera) · [Unity 粒子与模拟](https://github.com/AboutUnityParticles) · [Unity 渲染技术](https://github.com/AboutUnityRendering) · [Unity 着色器与材质](https://github.com/AboutUnityShader) · [Unity 精灵与图集](https://github.com/AboutUnitySprites) · [Unity 视觉特效](https://github.com/AboutUnityVFX) · [Unity 视频与采集](https://github.com/AboutUnityVideo)
 
