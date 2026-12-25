@@ -70,6 +70,8 @@
 
 ## 相关项目
 
+- [MediaPipeUnityPlugin](https://github.com/AboutUnity/MediaPipeUnityPlugin) 将 MediaPipe 接入 Unity，包含 Android 示例和构建说明。
+
 - [UnityToolbag](https://github.com/AboutUnity/UnityToolbag) 收录 Unity 开发工具，条件显示属性见 [Unity 2019.4 适配分支](https://github.com/AboutUnity/UnityToolbag/tree/variants/unity-2019)。
 
 - [tolua](https://github.com/AboutLua/tolua) 提供 Lua 与 Unity 的绑定，另有 [NewbieGameCoder 分支](https://github.com/AboutLua/tolua/tree/variants/newbiegamecoder)。
