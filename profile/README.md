@@ -56,6 +56,7 @@
 
 | 需要查看的功能 | 项目与版本 |
 | --- | --- |
+| 在 UGUI 中显示粒子特效 | [ParticleEffectForUGUI](https://github.com/AboutUnity/ParticleEffectForUGUI) · [旧版源码](https://github.com/AboutUnity/ParticleEffectForUGUI/tree/archive/legacy-develop) |
 | 从同步模型自动生成 LOD 组 | [MeshSync](https://github.com/AboutUnityGeometry/MeshSync) · [LOD 功能分支](https://github.com/AboutUnityGeometry/MeshSync/tree/variants/legacy-lod-visibility) |
 | 通过 Unity 包管理器接入自动化测试 | [unium](https://github.com/AboutUnityDiagnostics/unium) · [UPM 分支](https://github.com/AboutUnityDiagnostics/unium/tree/upm) |
 | 查看 Perfare 的 .NET 实现及历史版本 | [Il2CppDumper-DotNet](https://github.com/AboutUnity/Il2CppDumper-DotNet) · [版本标签](https://github.com/AboutUnity/Il2CppDumper-DotNet/tags) |
